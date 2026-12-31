@@ -60,4 +60,4 @@ Then open `http://localhost:8000` in your browser.
 - **Campus Email:** [lokeshs.btech2023@iuraipur.edu.in](mailto:lokeshs.btech2023@iuraipur.edu.in)
 - **LinkedIn:** [linkedin.com/in/senkulokesh2004](https://linkedin.com/in/senkulokesh2004)
 - **GitHub (Projects):** [github.com/SENKULOKESH123](https://github.com/SENKULOKESH123)
-- **Portfolio:** [senkulokesh123.github.io/SENKULOKESH123.github.io](https://senkulokesh123.github.io/)
+- **Portfolio:** [senkulokesh123.github.io](https://senkulokesh123.github.io/)
