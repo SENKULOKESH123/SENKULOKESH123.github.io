@@ -2,8 +2,8 @@
 
 Interactive 3D dark-mode developer portfolio built with **React 18**, **Vite**, and **Three.js**, showcasing my backend engineering, AI systems, projects, and journey.
 
-**Live Site:** https://senkulokesh123.github.io/SENKULOKESH123.github.io/  
-**Résumé (PDF):** https://senkulokesh123.github.io/SENKULOKESH123.github.io/SenkuLokesh_Resume.pdf
+**Live Site:** https://senkulokesh123.github.io/  
+**Résumé (PDF):** https://senkulokesh123.github.io/SenkuLokesh_Resume.pdf
 
 > Final-year B.Tech CSE undergraduate (**9.80 / 10 CGPA**) at The ICFAI University, Raipur (Expected May 2027). Open to **6-month SWE, Backend & AI Internship** roles starting **January 2027**.
 
@@ -60,4 +60,4 @@ Then open `http://localhost:8000` in your browser.
 - **Campus Email:** [lokeshs.btech2023@iuraipur.edu.in](mailto:lokeshs.btech2023@iuraipur.edu.in)
 - **LinkedIn:** [linkedin.com/in/senkulokesh2004](https://linkedin.com/in/senkulokesh2004)
 - **GitHub (Projects):** [github.com/SENKULOKESH123](https://github.com/SENKULOKESH123)
-- **Portfolio:** [senkulokesh123.github.io/SENKULOKESH123.github.io](https://senkulokesh123.github.io/SENKULOKESH123.github.io/)
+- **Portfolio:** [senkulokesh123.github.io/SENKULOKESH123.github.io](https://senkulokesh123.github.io/)
