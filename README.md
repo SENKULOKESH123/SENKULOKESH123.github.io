@@ -2,8 +2,8 @@
 
 Interactive 3D dark-mode developer portfolio built with **React 18**, **Vite**, and **Three.js**, showcasing my backend engineering, AI systems, projects, and journey.
 
-**Live Site:** https://senkulokesh123.github.io/LOKESH123999.github.io/  
-**Résumé (PDF):** https://senkulokesh123.github.io/LOKESH123999.github.io/SenkuLokesh_Resume.pdf
+**Live Site:** https://senkulokesh123.github.io/SENKULOKESH123.github.io/  
+**Résumé (PDF):** https://senkulokesh123.github.io/SENKULOKESH123.github.io/SenkuLokesh_Resume.pdf
 
 > Final-year B.Tech CSE undergraduate (**9.80 / 10 CGPA**) at The ICFAI University, Raipur (Expected May 2027). Open to **6-month SWE, Backend & AI Internship** roles starting **January 2027**.
 
@@ -28,9 +28,9 @@ Interactive 3D dark-mode developer portfolio built with **React 18**, **Vite**, 
 
 - **CampusCare** — Voice-first healthcare routing prototype helping hostel students find affordable nearby clinics in Hinglish, English, Telugu, and Odia (`React`, `Tailwind CSS`, `FastAPI`, `Docker Compose`) — *Round 2, India Runs on Voice (Scaler × Wispr Flow)*. [Portfolio Deck](https://www.canva.com/d/VgnIOa-FfMDCtFj)
 - **AI Research & Patent Hub** — 11+ module platform for research paper insights, patent clustering, TRL scoring, and funding discovery with JWT/RBAC (`React 18`, `Python`, `FastAPI`, `PostgreSQL`) — *Infosys Springboard Virtual Internship 7.0*.
-- **BloodConnect / LifeSaver** — Emergency blood donor matching platform with blood-group filtering, request tracking, and automated Twilio SMS alerts (`Python`, `REST APIs`, `MySQL`, `Bootstrap 5`) — *Top 14 Finalist, Startup Chhattisgarh*. [Source Repo](https://github.com/LOKESH123999/Blood-Donor-Platform)
-- **AI Career & JD Matcher** — NLP and RAG-powered resume-to-JD alignment tool for B.Tech students (`Python`, `Streamlit`, `NLP`, `RAG`). [Source Repo](https://github.com/LOKESH123999/resume-jd-matcher)
-- **Event X Management** — Responsive cross-browser event management web application with dynamic REST API data fetching (`HTML5`, `CSS3`, `JavaScript`, `Bootstrap 5`) — *Shripriti Educational & IT Hub Internship*. [Source Repo](https://github.com/LOKESH123999/EVENT-X-)
+- **BloodConnect / LifeSaver** — Emergency blood donor matching platform with blood-group filtering, request tracking, and automated Twilio SMS alerts (`Python`, `REST APIs`, `MySQL`, `Bootstrap 5`) — *Top 14 Finalist, Startup Chhattisgarh*. [Source Repo](https://github.com/SENKULOKESH123/Blood-Donor-Platform)
+- **AI Career & JD Matcher** — NLP and RAG-powered resume-to-JD alignment tool for B.Tech students (`Python`, `Streamlit`, `NLP`, `RAG`). [Source Repo](https://github.com/SENKULOKESH123/resume-jd-matcher)
+- **Event X Management** — Responsive cross-browser event management web application with dynamic REST API data fetching (`HTML5`, `CSS3`, `JavaScript`, `Bootstrap 5`) — *Shripriti Educational & IT Hub Internship*. [Source Repo](https://github.com/SENKULOKESH123/EVENT-X-)
 
 ---
 
@@ -45,8 +45,8 @@ Interactive 3D dark-mode developer portfolio built with **React 18**, **Vite**, 
 This repository hosts the pre-built production bundle deployed to GitHub Pages. To preview locally:
 
 ```bash
-git clone https://github.com/SENKULOKESH123/LOKESH123999.github.io.git
-cd LOKESH123999.github.io
+git clone https://github.com/SENKULOKESH123/SENKULOKESH123.github.io.git
+cd SENKULOKESH123.github.io
 python3 -m http.server 8000
 ```
 
@@ -59,5 +59,5 @@ Then open `http://localhost:8000` in your browser.
 - **Email:** [lokeshsenku@gmail.com](mailto:lokeshsenku@gmail.com)
 - **Campus Email:** [lokeshs.btech2023@iuraipur.edu.in](mailto:lokeshs.btech2023@iuraipur.edu.in)
 - **LinkedIn:** [linkedin.com/in/senkulokesh2004](https://linkedin.com/in/senkulokesh2004)
-- **GitHub (Projects):** [github.com/LOKESH123999](https://github.com/LOKESH123999)
-- **Portfolio:** [senkulokesh123.github.io/LOKESH123999.github.io](https://senkulokesh123.github.io/LOKESH123999.github.io/)
+- **GitHub (Projects):** [github.com/SENKULOKESH123](https://github.com/SENKULOKESH123)
+- **Portfolio:** [senkulokesh123.github.io/SENKULOKESH123.github.io](https://senkulokesh123.github.io/SENKULOKESH123.github.io/)
